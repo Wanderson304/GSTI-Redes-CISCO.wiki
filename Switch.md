@@ -7,5 +7,5 @@
 [Como acessar a configuração do switch / roteador](https://www.youtube.com/watch?v=YEte1DDucLI&list=PLucm8g_ezqNoXWMJKS31D7kFVd_oTg_kk) <br>
 [LINHAS DE ROUTERS E SWITCHES CISCO](https://www.dltec.com.br/curso/cisco/linhas-de-routers-e-switches-cisco) <br>
 
-[Home]() <br>
+[Home](https://github.com/Wanderson304/GSTI-Redes-CISCO-switch-/wiki) <br>
 

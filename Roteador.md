@@ -5,6 +5,3 @@
 
 [Switches Cisco](https://github.com/Wanderson304/GSTI-Redes-CISCO/wiki/Switch) <br>
 
-**Outros**
-
-[LabCisco: Configuração Básica de Roteadores Cisco](https://www.youtube.com/watch?v=-Jp1TEPUiWU&list=PLtQK9f28nQNolGD7DzbKeK2tA4oSCmFYC) <br>

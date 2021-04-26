@@ -4,6 +4,8 @@
 2 - [More CCNA Practice Labs](https://www.youtube.com/watch?v=Rz7zsUPHcj0&list=PLMJxnkHM1-hyXESK5OxrKUp2ab6YfFF6I) <br>
 3 - [CCNA S2 - Routing and Switching Essentials](https://www.youtube.com/watch?v=6qanNapZMM8&list=PLjQ5ns7ugQsnZ7JBL16c7_uKSLWmddsgw) <br>
 4 - [EVE-NG](https://www.youtube.com/watch?v=1uXZonbXSbg) <br>
+5.0 [Preview Lab Cisco Firepower IPsec Site to Site VPN EVE-ng Cloud (spanish)](https://www.youtube.com/watch?v=I3HkB2OxoHE) <br>
+5.1 [Emulando ASA e ASAv no EVE-NG](https://www.youtube.com/watch?v=Ss0-TknZwt8) <br>
 5 - [SUPER LAB CCNP CCIE ENTERPRISE](https://www.youtube.com/watch?v=wJONd9Ew2ls&list=PLlptdQv7iXEo7qrx2mF8sn4cpR6aRq82_&index=2) <br>
 
 **Outros**

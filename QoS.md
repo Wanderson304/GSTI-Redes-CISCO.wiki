@@ -9,3 +9,4 @@
 
 [1 - QOS : CLASSIFICANDO O TRÁFEGO](https://www.youtube.com/watch?v=93SN9p_mQg4&t=1341s) <br>
 [2 - QOS : FIM A FIM USANDO POLICY E SHAPING](https://www.youtube.com/watch?v=jYsHhRcNoO4) <br>
+[3 - MPLS Diagnóstico | QoS | Marcação/Priorização | DSCP | EXP | CPE](https://www.youtube.com/watch?v=qdAVfyZdMDU) <br>

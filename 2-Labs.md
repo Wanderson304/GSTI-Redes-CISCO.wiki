@@ -10,6 +10,7 @@
 
 **Outros**
 
+[SUPER LAB - CCNP CCIE ENTERPRISE - Playlist Completa Free!!!](https://netfindersbrasil.blogspot.com/2021/10/super-lab-ccnp-ccie-enterprise-playlist.html?fbclid=IwAR2DBUX1MZYHbncGZ7F7Kfiub-eLO50BpYe_aOyaHVHK4y8G2oXTrYlOCXQ) <br>
 [CISCO PACKET TRACER CONFIGURATION EXAMPLES](https://ipcisco.com/cisco-packet-tracer-configuration-examples/?fbclid=IwAR0KyTSsBRDLm2ravtuZc-5mjS-wfu1EqZbtkBRKzaAIY8P0_zp2TBnOEVg) <br>
 [CCIE Prep Program](https://mkto.cisco.com/ccie-prep.html?utm_campaign=ccid%3D290&utm_source=mediabuy&utm_medium=plinkedin-fwr5&li_fat_id=3e7007e2-2d92-48f2-be73-3c883e73feb0) - Programa de certificação CCIE (Escolha **Enterprise Infraestrutura**)<br>
 []() <br>

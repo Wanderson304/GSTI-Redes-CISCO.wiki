@@ -14,4 +14,7 @@
 
 - Exibir status de uma interface especifica. Ignorar os couchetes <br>
   show running-config fast [ 0/01 ] <br>
+
+- Acessar uma interface. Obs: Precisa estar em modo de configuração <br>
+  interface gigabitEthernet 0/0 
    

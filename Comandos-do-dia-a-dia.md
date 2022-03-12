@@ -11,3 +11,6 @@
 
 - Exibir status de uma interface especifica. Ignorar os cochetes <br>
   show running-config fast 0/01 <br>
+
+- Exibir informações completas das Interfaces
+  show interfaces <br>

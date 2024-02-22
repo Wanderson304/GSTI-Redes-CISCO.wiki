@@ -17,4 +17,7 @@
 
 - Acessar uma interface. Obs: Precisa estar em modo de configuração <br>
   interface gigabitEthernet 0/0 
+
+- Salvar uma alteração <br>
+  wr <br>
    

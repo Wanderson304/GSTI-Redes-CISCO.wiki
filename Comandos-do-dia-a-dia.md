@@ -18,6 +18,21 @@
 - Acessar uma interface. Obs: Precisa estar em modo de configuração <br>
   interface gigabitEthernet 0/0 
 
+- Remover ip de uma interface <br>
+  no ip add
+
+- Atualizar interface/após setar ip /deixar up
+  no shu
+
+- Entrar no modo interface <br>
+  int [numero da interface]
+
+- Adicionar IP <br>
+  ip add [ip] [mascara]
+
+- Sair do modo de configuração <br>
+  end
+
 - Salvar uma alteração <br>
   wr <br>
    

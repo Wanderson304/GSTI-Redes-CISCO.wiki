@@ -10,5 +10,5 @@
 
 **Outros**
 
-[????]() <br>
+[Script básico de configuração de Switch e/ou Roteadores CISCO](https://www.eduardopopovici.com/2018/06/script-basico-de-configuracao-de-switch.html) <br>
 [????]() <br>

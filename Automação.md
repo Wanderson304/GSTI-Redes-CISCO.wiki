@@ -11,4 +11,4 @@
 **Outros**
 
 [Script básico de configuração de Switch e/ou Roteadores CISCO](https://www.eduardopopovici.com/2018/06/script-basico-de-configuracao-de-switch.html) <br>
-[????]() <br>
+[Scripts de configurações úteis para CCENT, ICND-2 e CCNAX – CCNA Routing and Switching](https://www.dltec.com.br/blog/cisco/4-scrptis-de-configuracoes-uteis-para-ccent-icnd-2-e-ccnax-ccna-routing-and-switching/) <br>

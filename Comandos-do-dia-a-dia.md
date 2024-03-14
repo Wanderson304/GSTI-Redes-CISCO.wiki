@@ -1,6 +1,6 @@
 **Comandos do dia a dia**
 
-- Exibir informações do dispositivo <br:
+- Exibir configurações do dispositivo <br>
   show run <br>
 
 - Habilitar uso de comandos <br>

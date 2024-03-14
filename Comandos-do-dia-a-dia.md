@@ -36,6 +36,8 @@
 - Sair do modo de configuração <br>
   end
 
-- Salvar uma alteração <br>
+- Salvar uma alteração enquanto o aparelho estiver ligado<br>
   wr <br>
-   
+ 
+- Salvar alterações mesmo o dispositivo desligando <br>
+  copy running-config startup-config <br>

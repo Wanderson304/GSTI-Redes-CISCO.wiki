@@ -41,3 +41,6 @@
  
 - Salvar alterações mesmo o dispositivo desligando <br>
   copy running-config startup-config <br>
+
+- Exibir sessãoes ativas no equipamento que você está acessando <br>
+  show users <br>

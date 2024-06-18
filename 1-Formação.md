@@ -14,3 +14,4 @@
 Outros
 
 [Trocar o hostaname do equipamento](https://www.cisco.com/c/en/us/support/docs/smb/switches/cisco-small-business-300-series-managed-switches/smb1388-assign-device-host-name-on-300-series-managed-switches-using.html) <br>
+[Fluxo de inicialização de um Router Cisco](https://www.udemy.com/course/curso-completo-cisco-ccnav3-200-125/learn/lecture/6038828#overview) <br>

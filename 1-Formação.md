@@ -14,5 +14,6 @@
 Outros
 
 [Trocar o hostaname do equipamento](https://www.cisco.com/c/en/us/support/docs/smb/switches/cisco-small-business-300-series-managed-switches/smb1388-assign-device-host-name-on-300-series-managed-switches-using.html) <br>
-[Como um roteador ou switch Cisco Inicializa? Descubra aqui!](https://www.facebook.com/dltec/videos/como-um-roteador-ou-switch-cisco-inicializa-descubra-aqui/586855668714737/?locale=pt_BR) <br>
 [Fluxo de inicialização de um Router Cisco](https://www.udemy.com/course/curso-completo-cisco-ccnav3-200-125/learn/lecture/6038828#overview) <br>
+[Como um roteador ou switch Cisco Inicializa - Parte 1](https://www.facebook.com/dltec/videos/como-um-roteador-ou-switch-cisco-inicializa-descubra-aqui/586855668714737/?locale=pt_BR) <br>
+[Como um roteador ou switch Cisco Inicializa - Parte 2](https://www.facebook.com/dltec/videos/como-um-roteador-ou-switch-cisco-inicializa-descubra-aqui/586855668714737/?locale=pt_BR) <br>

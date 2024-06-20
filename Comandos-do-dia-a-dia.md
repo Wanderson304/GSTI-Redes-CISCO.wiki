@@ -38,6 +38,10 @@
 
 - Salvar uma alteração enquanto o aparelho estiver ligado<br>
   wr <br>
+
+  ou <br>
+
+  copy run start <br>
  
 - Salvar alterações mesmo o dispositivo desligando <br>
   copy running-config startup-config <br>

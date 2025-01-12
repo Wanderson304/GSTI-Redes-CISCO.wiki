@@ -10,7 +10,7 @@
   show ip interface brief <br>
 
 - Exibir status / contado / desconectado das portas do Switch <br>
-  show interfaces status <br>
+  show interfaces stats <br>
 
 - Exibir informações completas das Interfaces <br>
   show interfaces <br>

@@ -1,6 +1,6 @@
 **Formação - Preparatório Certificação**
 
-0 - [CCNP ROUTE (300-101)](https://www.dltec.com.br/curso/cisco/ccnp-route) ou [CCNP ROUTE (300-101)](https://www.udemy.com/course/cisco-ccnp-route-preparatorio-para-o-exame-300-101/) <br>
+0 -[CCNP ROUTE (300-101)](https://www.udemy.com/course/cisco-ccnp-route-preparatorio-para-o-exame-300-101/) <br>
 
 -> Certificação [CCST](https://github.com/Wanderson304/GSTI-Redes-CISCO/wiki/Certifica%C3%A7%C3%B5es) <br>
 

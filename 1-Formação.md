@@ -11,6 +11,10 @@
 
 [Roteadores](https://github.com/Wanderson304/GSTI-Redes-CISCO/wiki/Roteador) <br>
 
+**Consultas**
+
+[Série Redes IP](https://www.youtube.com/playlist?list=PLpP1bqOo8LjfH1Ma3jPRufgoShYMXGlBb) <br>
+
 Outros
 
 [Trocar o hostaname do equipamento](https://www.cisco.com/c/en/us/support/docs/smb/switches/cisco-small-business-300-series-managed-switches/smb1388-assign-device-host-name-on-300-series-managed-switches-using.html) <br>

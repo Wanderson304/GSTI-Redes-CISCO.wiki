@@ -15,6 +15,9 @@
 - Exibir informações completas das Interfaces <br>
   show interfaces <br>
 
+- Exibir a estrutura de ligação de portas e outros dispositivos <br>
+  show cdp neighbors
+
 - Exibir status de uma interface especifica. Ignorar os couchetes <br>
   show running-config fast [ 0/01 ] <br>
 

@@ -6,6 +6,7 @@
 
 **Automação - Python**
 
+[Automatizando Redes com Python](https://www.youtube.com/playlist?list=PLpP1bqOo8Ljfp9AIo6zfpakQax4Z4BUFy) <br>
 [Automação para Redes Cisco com Python 3](https://www.udemy.com/course/automatizando-roteadores-cisco-com-python-3/) <br>
 
 **Outros**

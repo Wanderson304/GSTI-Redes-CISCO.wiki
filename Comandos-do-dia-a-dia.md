@@ -51,3 +51,9 @@
 
 - Exibir sessãoes ativas no equipamento que você está acessando <br>
   show users <br>
+
+-  Exibir as vlasn e portas <br>
+   show vlan brief
+
+-  Exibir as a tabela de associação e portas e dispositivos - [[TOP]]<br>
+   show cdp neighbors

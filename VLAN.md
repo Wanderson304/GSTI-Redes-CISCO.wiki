@@ -2,6 +2,7 @@
 
 [Doc Configuring VLANs](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/sw/5_x/nx-os/layer2/configuration/guide/Cisco_Nexus_7000_Series_NX-OS_Layer_2_Switching_Configuration_Guide_Release_5-x_chapter4.html) <br>
 
+0 - [APRENDA VLAN (E COMECE A DOMINAR REDES)](https://www.youtube.com/watch?v=nDErdGmrRGo) <br>
 0 - [Como configurar VLans em dispositivos Cisco](https://www.alura.com.br/artigos/como-configurar-vlans-em-dispositivos-cisco) <br>
 1 - [Criando e configurando uma VLAN](https://www.youtube.com/watch?v=KF-9SEidcJ4) <br>
 2 - [Roteamento entre VLAN em Dispositivos Cisco](http://www.dltec.com.br/blog/cisco/roteamento-entre-vlan-em-dispositivos-cisco/) <br>

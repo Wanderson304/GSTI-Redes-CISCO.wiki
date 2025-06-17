@@ -14,5 +14,9 @@
 
 [Home](https://github.com/Wanderson304/GSTI-Redes-CISCO-switch-/wiki) <br>
 
+**Outros**
+
+[Prática com Cabo Console](https://www.youtube.com/watch?v=hNT0bmyASV0) <br>
+
 
 

@@ -4,6 +4,7 @@
 **Treinamentos**
 
 [Quais são as CATEGORIAS DE SWITCHES e quais diferenças entre elas?](https://www.youtube.com/watch?v=IPAvjbwFopY) <br>
+[Switch Gerenciável L2 ou L3? Quais são as diferenças?](https://www.youtube.com/watch?v=i-tOn_Wwhw0) <br>
 [COMO FUNCIONA UM SWITCH (VOCÊ PRECISA APRENDER ISSO)](https://www.youtube.com/watch?v=iOmC51aepKc) <br>
 [Configurações básicas de um switch 2960](https://www.youtube.com/watch?v=C_zzE4zu6Aw) - [[TOP]] <br>
 [Tipos de Interfaces em Switches Cisco - L2, SVI e Roteadas](https://www.youtube.com/watch?v=-crcGuymR4s) <br>

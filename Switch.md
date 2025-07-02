@@ -16,6 +16,7 @@
 
 **Outros**
 
+[Qual é a Diferença entre Switch Empilhável e Cascateável](https://www.youtube.com/watch?v=vfdxyjfHnRM) <br>
 [REDES👊CASCATEAMENTO DE SWITCHS👊](https://www.youtube.com/watch?v=gUwCSCgwNQ0) <br>
 [Duvida cascateamento de switch gerenciavel](https://www.youtube.com/watch?v=aGAj3ycnMN0) <br>
 [Tutorial de como fazer o cascateamento de switches](https://www.youtube.com/watch?v=khOaf1r6Wqg) <br>

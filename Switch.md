@@ -16,7 +16,12 @@
 
 **Outros**
 
+[REDES👊CASCATEAMENTO DE SWITCHS👊](https://www.youtube.com/watch?v=gUwCSCgwNQ0) <br>
+[Duvida cascateamento de switch gerenciavel](https://www.youtube.com/watch?v=aGAj3ycnMN0) <br>
+[Tutorial de como fazer o cascateamento de switches](https://www.youtube.com/watch?v=khOaf1r6Wqg) <br>
 [Prática com Cabo Console](https://www.youtube.com/watch?v=hNT0bmyASV0) <br>
+[Empilhamento de Switches](https://www.youtube.com/watch?v=_xNp_AqM9vk) <br>
+[Cascateamento de Switches](https://www.youtube.com/watch?v=Vnkky7QnPOM&t=568s) <br>
 
 
 

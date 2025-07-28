@@ -4,6 +4,7 @@
 [Qualidade dos Serviços em Ambientes de Rede: da teoria à prática/QoS rede](https://www.youtube.com/watch?v=sff1t3CN7qc) <br>
 [CCNP ENCOR - QoS - Quality of Service](https://www.youtube.com/watch?v=-O6Z-tszfFo) <br>
 [QoS em Modo Gravado - Ambiente Cisco](http://netfindersbrasil.blogspot.com/2021/01/curso-qos-em-modo-gravado-ambiente-cisco.html) <br>
+[Configuração de QoS em roteadores Cisco](https://www.youtube.com/watch?v=Ol9LnixPvKI) <br>
 
 **Outros**
 

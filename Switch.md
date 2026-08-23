@@ -24,6 +24,7 @@
 [Prática com Cabo Console](https://www.youtube.com/watch?v=hNT0bmyASV0) <br>
 [Empilhamento de Switches](https://www.youtube.com/watch?v=_xNp_AqM9vk) <br>
 [Cascateamento de Switches](https://www.youtube.com/watch?v=Vnkky7QnPOM&t=568s) <br>
+[Cisco Switch Stacking](https://www.youtube.com/watch?v=7kjF_XuTpUc) <br>
 
 
 

@@ -11,6 +11,7 @@
 [Switches e roteadores cisco](https://www.youtube.com/watch?v=2cRWbUGaDNU&list=PLz569Xju_RANhCsPy9nLO5rZPWFbZ0XR1) <br>
 [Como acessar a configuração do switch / roteador](https://www.youtube.com/watch?v=YEte1DDucLI&list=PLucm8g_ezqNoXWMJKS31D7kFVd_oTg_kk) <br>
 [CCNP SWITCH (300-115)](https://www.dltec.com.br/curso/cisco/ccnp-switch) <br>
+[Fusão de Vários Switches em Um Só: Switch Stacking/cascateamento](https://www.youtube.com/watch?v=UHfR37F2AnI) - [[BASE]] <br>
 
 [Home](https://github.com/Wanderson304/GSTI-Redes-CISCO-switch-/wiki) <br>
 
